@@ -1,0 +1,14 @@
+{
+  "slug": "LukacsProportionSum",
+  "issue": "TuriMath/lukacs-proportion-sum-theorem#1",
+  "tier": 3,
+  "source": "Lukacs 1955, Ann. Math. Statist. 26, 319-324; Wikipedia 'Lukacs's proportion-sum independence theorem' (two positive variables)",
+  "statement_provenance": "blind-double",
+  "verdict": "proved",
+  "attempts": {"formalize_rounds": 1, "equiv": 1, "prove": 1},
+  "mathlib_lemmas": ["ProbabilityTheory.IndepFun.integral_fun_mul_eq_mul_integral", "hasDerivAt_integral_of_dominated_loc_of_deriv_le", "tendsto_integral_filter_of_dominated_convergence", "polynomialFunctions_closure_eq_top", "MeasureTheory.ext_of_forall_integral_eq_of_IsFiniteMeasure", "Measurable.measurableEmbedding", "Real.integral_rpow_mul_exp_neg_mul_Ioi", "MeasureTheory.prod_withDensity", "MeasureTheory.lintegral_sub_right_eq_self", "Real.map_volume_mul_left", "MeasureTheory.lintegral_lintegral_swap", "IsOpen.exists_is_const_of_deriv_eq_zero", "HasDerivAt.rpow_const"],
+  "calibration": false,
+  "toolchain": "leanprover/lean4:v4.36.0",
+  "mathlib_rev": "fc4f59e577feb1a4956671bc04ac18aaaf8cd842",
+  "notes": "Direction (<=): joint law of (Y1,Y2) is a product of withDensity measures; (w,p) change of variables by a shift, a Tonelli swap and a rescaling (Change.lean); the product form of the density gives the product rule for W,P. Direction (=>): E[Y1^k e^{-sW}] = E[P^k] E[W^k e^{-sW}] for k=1,2 (independence of W,P) turn into two identities for L_i(s)=E e^{-sY_i}, M_i=E Y_i e^{-sY_i}, N_i=E Y_i^2 e^{-sY_i} (derivatives under the integral). They give (M1/L1)' = K (M1/L1)^2 and M2/L2 = c M1/L1, so M1/L1 = 1/(a+bs). b>0 gives a gamma Laplace transform with shapes 1/b and c/b and common scale b/a; uniqueness of the law from the Laplace transform at the integers (Weierstrass on [0,1] via t=e^{-x}) finishes. b=0 forces Y1 a.s. constant, contradicting non-degeneracy. Non-degeneracy of Y2 is not needed. No sorry; no first moment assumed."
+}
