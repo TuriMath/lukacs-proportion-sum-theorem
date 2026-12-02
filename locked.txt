@@ -1,1 +1,4 @@
 # sha256  path. Statements locked after their A<->B PR merged. Lines are only ever added (scripts/gate.py, check 6).
+c2fbaf392da2d9f2661d158e80d767901d3770a2f1c301fe9768f10f6bfb1cd0  Theorems/LukacsProportionSum/A.lean
+8939351cf0852841484ba6c32b6c57b5ca372bc64ba99d5a83902970cb2e478c  Theorems/LukacsProportionSum/B.lean
+b673330355812f8ad1346ab202e28f12bd53929b3db237566248045f3f39246b  Theorems/LukacsProportionSum/Equiv.lean
